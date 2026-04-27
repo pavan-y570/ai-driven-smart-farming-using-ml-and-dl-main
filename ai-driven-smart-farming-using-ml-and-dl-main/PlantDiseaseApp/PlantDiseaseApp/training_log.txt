@@ -1,0 +1,32 @@
+2025-12-01 21:11:14,990 - Epoch 1, Train Loss: 1.4512, Train Acc: 57.07%, Val Loss: 0.9188, Val Acc: 71.11%
+2025-12-01 21:23:36,969 - Epoch 1, Train Loss: 1.4512, Train Acc: 57.07%, Val Loss: 0.9188, Val Acc: 71.11%
+2025-12-02 12:27:04,397 - INFO - Epoch 1/30 - train_loss 1.3111 train_acc 61.35%  val_loss 0.6721 val_acc 77.36%
+2025-12-02 12:31:01,924 - INFO - Epoch 2/30 - train_loss 0.8769 train_acc 72.86%  val_loss 0.4621 val_acc 84.92%
+2025-12-02 12:35:34,564 - INFO - Epoch 3/30 - train_loss 0.7379 train_acc 77.68%  val_loss 0.3725 val_acc 87.14%
+2025-12-02 12:40:01,520 - INFO - Epoch 4/30 - train_loss 0.6227 train_acc 80.82%  val_loss 0.4195 val_acc 86.60%
+2025-12-02 12:44:28,757 - INFO - Epoch 5/30 - train_loss 0.5256 train_acc 84.07%  val_loss 0.3912 val_acc 88.02%
+2025-12-02 12:48:58,845 - INFO - Epoch 6/30 - train_loss 0.4810 train_acc 85.19%  val_loss 0.2912 val_acc 90.96%
+2025-12-02 12:54:33,903 - INFO - Epoch 7/30 - train_loss 0.4336 train_acc 86.63%  val_loss 0.3036 val_acc 89.95%
+2025-12-02 13:00:27,132 - INFO - Epoch 8/30 - train_loss 0.4069 train_acc 87.63%  val_loss 0.1741 val_acc 94.51%
+2025-12-02 13:06:04,993 - INFO - Epoch 9/30 - train_loss 0.3908 train_acc 88.63%  val_loss 0.2392 val_acc 92.60%
+2025-12-02 13:11:39,722 - INFO - Epoch 10/30 - train_loss 0.3129 train_acc 90.40%  val_loss 0.2685 val_acc 92.28%
+2025-12-02 13:17:38,838 - INFO - Epoch 11/30 - train_loss 0.3295 train_acc 90.46%  val_loss 0.4364 val_acc 88.66%
+2025-12-02 13:23:33,978 - INFO - Epoch 12/30 - train_loss 0.3188 train_acc 90.23%  val_loss 0.1885 val_acc 95.03%
+2025-12-02 13:29:27,486 - INFO - Epoch 13/30 - train_loss 0.2051 train_acc 93.80%  val_loss 0.1051 val_acc 96.58%
+2025-12-02 13:35:20,353 - INFO - Epoch 14/30 - train_loss 0.1706 train_acc 94.77%  val_loss 0.1004 val_acc 97.00%
+2025-12-02 13:41:11,381 - INFO - Epoch 15/30 - train_loss 0.1482 train_acc 95.30%  val_loss 0.0939 val_acc 97.25%
+2025-12-02 13:47:07,363 - INFO - Epoch 16/30 - train_loss 0.1572 train_acc 95.15%  val_loss 0.0962 val_acc 97.03%
+2025-12-02 13:53:00,092 - INFO - Epoch 17/30 - train_loss 0.1580 train_acc 95.00%  val_loss 0.0880 val_acc 97.29%
+2025-12-02 13:58:55,266 - INFO - Epoch 18/30 - train_loss 0.1469 train_acc 95.45%  val_loss 0.0893 val_acc 97.35%
+2025-12-02 14:04:49,047 - INFO - Epoch 19/30 - train_loss 0.1349 train_acc 96.02%  val_loss 0.0840 val_acc 97.35%
+2025-12-02 14:10:53,799 - INFO - Epoch 20/30 - train_loss 0.1537 train_acc 95.69%  val_loss 0.1129 val_acc 96.74%
+2025-12-02 14:19:37,890 - INFO - Epoch 21/30 - train_loss 0.1303 train_acc 96.13%  val_loss 0.0840 val_acc 97.48%
+2025-12-02 14:27:59,870 - INFO - Epoch 22/30 - train_loss 0.1202 train_acc 96.33%  val_loss 0.1001 val_acc 97.06%
+2025-12-02 14:36:42,601 - INFO - Epoch 23/30 - train_loss 0.1206 train_acc 96.35%  val_loss 0.1121 val_acc 96.83%
+2025-12-02 14:45:36,661 - INFO - Epoch 24/30 - train_loss 0.0869 train_acc 97.31%  val_loss 0.0584 val_acc 98.29%
+2025-12-02 14:54:23,466 - INFO - Epoch 25/30 - train_loss 0.0724 train_acc 97.76%  val_loss 0.0598 val_acc 98.26%
+2025-12-02 15:02:42,455 - INFO - Epoch 26/30 - train_loss 0.0779 train_acc 97.40%  val_loss 0.0518 val_acc 98.35%
+2025-12-02 15:10:53,715 - INFO - Epoch 27/30 - train_loss 0.0704 train_acc 97.85%  val_loss 0.0500 val_acc 98.51%
+2025-12-02 15:17:29,121 - INFO - Epoch 28/30 - train_loss 0.0702 train_acc 97.85%  val_loss 0.0504 val_acc 98.39%
+2025-12-02 15:23:04,003 - INFO - Epoch 29/30 - train_loss 0.0719 train_acc 97.91%  val_loss 0.0467 val_acc 98.68%
+2025-12-02 15:28:49,313 - INFO - Epoch 30/30 - train_loss 0.0656 train_acc 97.96%  val_loss 0.0564 val_acc 98.51%
